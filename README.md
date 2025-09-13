@@ -36,37 +36,25 @@ The end goal is to create a business solution report satisfying all the demands 
 
 ## Installation
   
-Apart from the pre-installed Microsoft Office Suite, we need to install 2 important softwares.
+Apart from the pre-installed Microsoft Office Suite, we need to install 2 important softwares:
 
-1. Power BI Desktop is used which is an open source Data Visualization software created by Microsoft as part of the Microsoft Business Intelligence Toolkit.
-  
-   1.1 As per your system specifications. [Download Power BI from here.](https://powerbi.microsoft.com/en-us/downloads/)
-  
-   1.2 [Step by step installation guide.](https://www.youtube.com/watch?v=T_qnV-HTb-M)
- 
-2. Microsft SQL Server, a relational database management system developed by Microsoft is used for Data Storage, Retrieval and data transformation.
-  
-   2.1 [Download the SQL Server 2019 Developer version from this link](https://www.microsoft.com/en-in/sql-server/sql-server-downloads)
-   
-   2.2 [SQL Server 2019 Developer - Step by step installation guide.](https://www.youtube.com/watch?v=7GVFYt6_ZFM)
-  
- 
-3. Microsoft SQL Server Management Studio, a software application first launched with Microsoft SQL
-  
-   3.1 [Download SQL Server Management Studio 18.10 from this link](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver15)
-  
-   3.2 [SQL Server Management Studio - Step by step installation guide. ](https://www.youtube.com/watch?v=CqpURYqK_wU)
-  
+1. **Power BI Desktop**  
+   - Used for data visualization as part of the Microsoft Business Intelligence Toolkit.  
+   - Install as per your system specifications.  
 
-[(Back to top)](#table-of-contents)
+2. **Microsoft SQL Server**  
+   - A relational database management system used for data storage, retrieval, and transformation.  
+   - Install the SQL Server Developer version.  
 
+3. **Microsoft SQL Server Management Studio (SSMS)**  
+   - A software application for managing SQL Server databases.  
+   - Install the latest version compatible with your SQL Server.  
 
 ## Background
 
 ### What is Sales analysis?
 
 As the name suggests, sales analysis involves analyzing the sales made by a company over a period of time. Many companies have a monthly sales analysis , a quarterly sales analysis or an annual sales analysis. A regular sales analysis helps the company understand where they are performing better and where they need to improve. Sales analysis also allows the company to make proper budget allocations so that the profit is maximized.
-> [For more details about Sales Analysis, go through my blog.](https://inblog.in/Sales-Analysis-and-Management-v78SlMKYMg)
 
 [(Back to top)](#table-of-contents)
 
